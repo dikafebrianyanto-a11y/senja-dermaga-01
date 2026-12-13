@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Dermaga — musim memancing 14 hari</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="app">
+  <section id="stage">
+    <canvas id="water" width="880" height="720"></canvas>
+    <div id="controls">
+      <div id="baits" aria-label="Pilih umpan"></div>
+      <button id="cast" class="cast">Tahan untuk melempar</button>
+      <button id="end-day" class="ghost">Akhiri hari</button>
+      <button id="mute" class="ghost" title="Suara">Suara: nyala</button>
+    </div>
+    <p id="help">Tahan <b>SPASI</b> / klik-tahan untuk mengisi kekuatan, lepas untuk melempar.
+      Saat pelampung tenggelam dan tanda <b>!</b> muncul, tekan cepat untuk menyentak.
+      Saat ikan melawan: tahan untuk menggulung, lepas saat tegangan masuk zona merah.</p>
+  </section>
+  <aside id="board">
+    <header>
+      <h1>Senja Dermaga</h1>
+      <p>Musim memancing 14 hari: baca pasar, naikkan peralatan, buka spot dalam,
+        dan bankkan 18.000 koin sebelum senja terakhir.</p>
+    </header>
+    <nav id="tabs"></nav>
+    <div id="panel"></div>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
